@@ -1,6 +1,6 @@
 # MASH Garage theme
 
-A Home Assistant theme that matches the M.A.S.H. panel: charcoal surfaces, safety-orange accent,
+A Home Assistant theme that matches the M.A.S.H. panel: charcoal surfaces, cyan/teal accent,
 Barlow / Barlow Condensed type and JetBrains Mono numbers.
 
 ## Install

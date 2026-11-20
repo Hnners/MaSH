@@ -21,7 +21,7 @@ from .logic import (CATEGORIES, PRESETS, compute_task, compute_warranty, next_fi
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("mash")
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 HERE = os.path.dirname(__file__)
 OPTIONS_PATH = os.path.join(db.DATA_DIR, "options.json")
 DEFAULTS = {

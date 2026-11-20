@@ -5,7 +5,7 @@
   --line: #3a3b3f;
   --text: #ececec;
   --muted: #a8a8a8;
-  --accent: #ff7a1a;
+  --accent: #22c3c9;
   --accent-ink: #1a1b1d;
   --over: #ff5a4f;
   --soon: #ffb020;
@@ -19,7 +19,7 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); font-size: 16px; }
 a { color: var(--accent); }
-a:hover { color: #ffa366; }
+a:hover { color: #6fdde1; }
 button, input, select, textarea { font: inherit; color: inherit; }
 .page { max-width: 1240px; margin: 0 auto; padding: 24px 20px 48px; display: flex; flex-direction: column; gap: 24px; }
 
@@ -40,7 +40,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .btn { min-height: 44px; padding: 0 18px; border-radius: var(--r); border: 2px solid var(--line); background: transparent; color: var(--text); font-family: var(--head); font-size: 17px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; white-space: nowrap; }
 .btn:hover { border-color: #5a5b60; color: #fff; }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-.btn-primary:hover { background: #ff8f3d; border-color: #ff8f3d; color: var(--accent-ink); }
+.btn-primary:hover { background: #4fd3d8; border-color: #4fd3d8; color: var(--accent-ink); }
 .btn-danger { border-color: var(--over); color: #ffd0cc; }
 .btn-sm { min-height: 36px; padding: 0 12px; font-size: 15px; }
 .icon-btn { width: 40px; height: 40px; border-radius: var(--r); border: 2px solid var(--line); background: transparent; color: var(--text); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
