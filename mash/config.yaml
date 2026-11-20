@@ -1,0 +1,49 @@
+name: M.A.S.H.
+version: "0.1.0"
+slug: mash
+description: Maintenance And Servicing Helper – track car servicing, MOTs, boiler services and household maintenance with countdowns, costs and documents.
+url: https://github.com/Hnners/M.A.S.H.
+arch:
+  - amd64
+  - aarch64
+init: true
+startup: application
+boot: auto
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:wrench-clock
+panel_title: M.A.S.H.
+panel_admin: false
+homeassistant_api: true
+options:
+  soon_days: 30
+  soon_miles: 1000
+  notify_services: []
+  notify_days:
+    - 30
+    - 7
+    - 1
+    - 0
+  notify_time: "09:00"
+  overdue_repeat_days: 7
+  persistent_notifications: true
+  dvsa_client_id: ""
+  dvsa_client_secret: ""
+  dvsa_api_key: ""
+  dvsa_tenant_id: ""
+  max_upload_mb: 25
+schema:
+  soon_days: int(1,365)
+  soon_miles: int(0,100000)
+  notify_services:
+    - str
+  notify_days:
+    - int(0,365)
+  notify_time: match(^([01]\d|2[0-3]):[0-5]\d$)
+  overdue_repeat_days: int(0,90)
+  persistent_notifications: bool
+  dvsa_client_id: str?
+  dvsa_client_secret: password?
+  dvsa_api_key: password?
+  dvsa_tenant_id: str?
+  max_upload_mb: int(1,500)
