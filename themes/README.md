@@ -11,7 +11,7 @@ Barlow / Barlow Condensed type and JetBrains Mono numbers.
    ```bash
    mkdir -p /config/themes
    wget -O /config/themes/mash-garage.yaml \
-     https://raw.githubusercontent.com/Hnners/M.A.S.H./main/themes/mash-garage.yaml
+     https://raw.githubusercontent.com/Hnners/MaSH/main/themes/mash-garage.yaml
    ```
 
 2. Make sure `configuration.yaml` loads the themes folder (skip this if it's already there):

@@ -21,7 +21,7 @@ maintenance, with countdowns, costs, invoices and warranties, in its own sidebar
 
 1. In Home Assistant, go to **Settings → Add-ons → Add-on store**, open the **⋮** menu and choose
    **Repositories**.
-2. Add `https://github.com/Hnners/M.A.S.H.` and close the dialog.
+2. Add `https://github.com/Hnners/MaSH` and close the dialog.
 3. Find **M.A.S.H.** in the store, install it, turn on **Show in sidebar**, and start it.
 
 See [mash/DOCS.md](mash/DOCS.md) for configuration, the DVSA set-up, sensors, the calendar and notifications.
