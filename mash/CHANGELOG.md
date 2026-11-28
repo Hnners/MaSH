@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Pages use the full width of the window on wide screens.
+
 ## 0.1.1
 - Accent colour changed from safety orange to cyan/teal (matches the MASH Garage theme).
 
