@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Updates to the page always show straight away, without a browser that kept the old look.
+
 ## 0.1.2
 
 - Pages use the full width of the window on wide screens.

@@ -1,5 +1,6 @@
 """M.A.S.H. — Maintenance And Servicing Helper. Home Assistant add-on backend."""
 import asyncio
+import hashlib
 import json
 import logging
 import mimetypes
@@ -21,8 +22,21 @@ from .logic import (CATEGORIES, PRESETS, compute_task, compute_warranty, next_fi
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("mash")
 
-VERSION = "0.1.1"
+VERSION = "0.1.3"
 HERE = os.path.dirname(__file__)
+
+
+def _assets_fingerprint():
+    """A short hash of the page's script and styles, put on their URLs so a browser
+    fetches them again whenever they change, whatever the version number says."""
+    digest = hashlib.sha1()
+    for name in ("style.css", "app.js"):
+        with open(os.path.join(HERE, "static", name), "rb") as f:
+            digest.update(f.read())
+    return digest.hexdigest()[:10]
+
+
+ASSETS = _assets_fingerprint()
 OPTIONS_PATH = os.path.join(db.DATA_DIR, "options.json")
 DEFAULTS = {
     "soon_days": 30,
@@ -874,7 +888,7 @@ async def startup():
 @app.get("/")
 async def index():
     with open(os.path.join(HERE, "static", "index.html")) as f:
-        html = f.read().replace("{{VERSION}}", VERSION)
+        html = f.read().replace("{{VERSION}}", ASSETS)
     return Response(html, media_type="text/html", headers={"Cache-Control": "no-cache"})
 
 
